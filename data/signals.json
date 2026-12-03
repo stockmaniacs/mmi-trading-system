@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-03",
+    "mmi": 65.75122231789639,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "neutral",
+    "mmiDelta": -0.38,
+    "mmiDeltaWeek": 0.98,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI holds at 65.75 in the Greed zone with neutral momentum (-0.38 pts). No immediate action required — hold existing positions with defined stop-losses. Watch for a directional break: above 70 (reduce) or below 50 (evaluate entry).",
+    "isHighAlert": false,
+    "nifty50Close": 25648.5,
+    "niftyNext50Close": 73410.85,
+    "subIndicators": {
+      "vix": -15.31,
+      "fii": -90204,
+      "skew": -0.35,
+      "momentum": 3.5517779476041325,
+      "trin": 0.12648788986985932,
+      "extrema": 0.092
+    }
+  },
+  {
     "date": "2026-12-02",
     "mmi": 66.12732817420917,
     "zone": "greed",
@@ -2126,30 +2150,6 @@
     "isHighAlert": false,
     "nifty50Close": 23767.45,
     "niftyNext50Close": 71766,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
-    }
-  },
-  {
-    "date": "2026-07-23",
-    "mmi": 56.51,
-    "zone": "greed",
-    "signal": "HOLD",
-    "color": "#f59e0b",
-    "emoji": "🟡",
-    "momentum": "falling_fast",
-    "mmiDelta": -6.59,
-    "mmiDeltaWeek": 3.56,
-    "action": "Greed zone (50Ã¢ÂÂ70): stay cautious about new positions. If MMI is heading toward Extreme Greed Ã¢ÂÂ reduce exposure. If cooling from Extreme Greed Ã¢ÂÂ wait for a better entry before deploying fresh capital.",
-    "analysis": "MMI at 56.5 Ã¢ÂÂ Greed zone, momentum cooling (-6.6 pts). Prepare a watchlist; a dip toward Fear offers better entries.",
-    "isHighAlert": false,
-    "nifty50Close": 23869.6,
-    "niftyNext50Close": 71840.45,
     "subIndicators": {
       "vix": null,
       "fii": null,
