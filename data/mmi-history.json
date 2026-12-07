@@ -10318,5 +10318,53 @@
       "trin": 0.12648788986985932,
       "extrema": 0.092
     }
+  },
+  {
+    "date": "2026-12-04",
+    "mmi": 74.65796780751381,
+    "zone": "extreme_greed",
+    "signal": "REDUCE",
+    "color": "#f97316",
+    "emoji": "🟠",
+    "momentum": "rising_fast",
+    "mmiDelta": 8.91,
+    "mmiDeltaWeek": 0,
+    "action": "Extreme Greed (>70): avoid opening fresh positions. Markets are overbought and likely to turn downwards. Book partial profits, especially in high-beta and speculative positions.",
+    "analysis": "MMI has jumped sharply to 74.66 (+8.91 pts today), pushing deeper into Extreme Greed. VIX at N/A. Markets are running hot. Avoid aggressive new entries — risk-reward is skewed to the downside. Consider partial profit-booking in overvalued names.",
+    "isHighAlert": false,
+    "nifty50Close": null,
+    "niftyNext50Close": null,
+    "subIndicators": {
+      "vix": null,
+      "fii": null,
+      "skew": null,
+      "momentum": null,
+      "trin": null,
+      "extrema": null
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "mmi": 77.63751574348973,
+    "zone": "extreme_greed",
+    "signal": "REDUCE",
+    "color": "#f97316",
+    "emoji": "🟠",
+    "momentum": "rising",
+    "mmiDelta": 2.98,
+    "mmiDeltaWeek": 10.26,
+    "action": "Extreme Greed (>70): avoid opening fresh positions. Markets are overbought and likely to turn downwards. Book partial profits, especially in high-beta and speculative positions.",
+    "analysis": "MMI is at 77.64 in Extreme Greed territory (+2.98 pts today, +10.26 pts this week). Markets are overbought and unlikely to reward fresh long positions. Trail stop-losses on existing holdings, reduce speculative bets, and have a profit-booking plan ready.",
+    "isHighAlert": false,
+    "nifty50Close": 25921.2,
+    "niftyNext50Close": 73719.55,
+    "subIndicators": {
+      "vix": -14.96,
+      "fii": -94514,
+      "skew": -0.21,
+      "momentum": 3.6140468332210443,
+      "trin": 0.6109915682149172,
+      "extrema": 0.092
+    }
   }
 ]
