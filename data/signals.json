@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-08",
+    "mmi": 69.01567743064908,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "falling_fast",
+    "mmiDelta": -8.62,
+    "mmiDeltaWeek": -0.81,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has dipped to 69.02 within the Greed zone (-8.62 pts today, -0.81 pts this week). Greed is reducing. More patience is suggested before looking for fresh opportunities — wait for MMI to drop toward Fear or Extreme Fear for a better entry point.",
+    "isHighAlert": false,
+    "nifty50Close": 25935.35,
+    "niftyNext50Close": 73773.25,
+    "subIndicators": {
+      "vix": -14.43,
+      "fii": -88818,
+      "skew": -0.21,
+      "momentum": 3.6524704122264535,
+      "trin": -0.564348591796522,
+      "extrema": 0.1
+    }
+  },
+  {
     "date": "2026-12-07",
     "mmi": 77.63751574348973,
     "zone": "extreme_greed",
@@ -2126,30 +2150,6 @@
     "isHighAlert": false,
     "nifty50Close": 24250.2,
     "niftyNext50Close": 72626.55,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
-    }
-  },
-  {
-    "date": "2026-07-28",
-    "mmi": 47.75,
-    "zone": "fear",
-    "signal": "WATCH",
-    "color": "#84cc16",
-    "emoji": "🟡",
-    "momentum": "falling",
-    "mmiDelta": -1.35,
-    "mmiDeltaWeek": -14.38,
-    "action": "Fear zone (30Ã¢ÂÂ50): action depends on trajectory. If MMI is falling Ã¢ÂÂ wait for Extreme Fear (<30) as a better entry. If MMI is recovering from Extreme Fear Ã¢ÂÂ selective positions may be considered.",
-    "analysis": "MMI at 47.8 Ã¢ÂÂ Fear zone (-1.4 pts). Oversold short-term. Begin accumulating quality stocks and index funds in 2Ã¢ÂÂ3 tranches.",
-    "isHighAlert": false,
-    "nifty50Close": 23985.35,
-    "niftyNext50Close": 72087.45,
     "subIndicators": {
       "vix": null,
       "fii": null,
