@@ -10366,5 +10366,29 @@
       "trin": 0.6109915682149172,
       "extrema": 0.092
     }
+  },
+  {
+    "date": "2026-12-08",
+    "mmi": 69.01567743064908,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "falling_fast",
+    "mmiDelta": -8.62,
+    "mmiDeltaWeek": -0.81,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has dipped to 69.02 within the Greed zone (-8.62 pts today, -0.81 pts this week). Greed is reducing. More patience is suggested before looking for fresh opportunities — wait for MMI to drop toward Fear or Extreme Fear for a better entry point.",
+    "isHighAlert": false,
+    "nifty50Close": 25935.35,
+    "niftyNext50Close": 73773.25,
+    "subIndicators": {
+      "vix": -14.43,
+      "fii": -88818,
+      "skew": -0.21,
+      "momentum": 3.6524704122264535,
+      "trin": -0.564348591796522,
+      "extrema": 0.1
+    }
   }
 ]
