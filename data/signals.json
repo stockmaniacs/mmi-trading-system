@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-09",
+    "mmi": 69.61107544635296,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "neutral",
+    "mmiDelta": 0.6,
+    "mmiDeltaWeek": 3.48,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI holds at 69.61 in the Greed zone with neutral momentum (+0.60 pts). No immediate action required — hold existing positions with defined stop-losses. Watch for a directional break: above 70 (reduce) or below 50 (evaluate entry).",
+    "isHighAlert": false,
+    "nifty50Close": 25963.35,
+    "niftyNext50Close": 73678.75,
+    "subIndicators": {
+      "vix": -14.45,
+      "fii": -86488,
+      "skew": -0.21,
+      "momentum": 3.6827429668600997,
+      "trin": 0.36663986734136006,
+      "extrema": 0.114
+    }
+  },
+  {
     "date": "2026-12-08",
     "mmi": 69.01567743064908,
     "zone": "greed",
@@ -2126,30 +2150,6 @@
     "isHighAlert": false,
     "nifty50Close": 24317.15,
     "niftyNext50Close": 72698.95,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
-    }
-  },
-  {
-    "date": "2026-07-29",
-    "mmi": 55.89,
-    "zone": "greed",
-    "signal": "HOLD",
-    "color": "#f59e0b",
-    "emoji": "🟡",
-    "momentum": "rising_fast",
-    "mmiDelta": 8.14,
-    "mmiDeltaWeek": -7.21,
-    "action": "Greed zone (50Ã¢ÂÂ70): stay cautious about new positions. If MMI is heading toward Extreme Greed Ã¢ÂÂ reduce exposure. If cooling from Extreme Greed Ã¢ÂÂ wait for a better entry before deploying fresh capital.",
-    "analysis": "MMI at 55.9 Ã¢ÂÂ Greed zone, rising (+8.1 pts). Stay invested in quality holdings but resist chasing momentum.",
-    "isHighAlert": false,
-    "nifty50Close": 24250.2,
-    "niftyNext50Close": 72626.55,
     "subIndicators": {
       "vix": null,
       "fii": null,
