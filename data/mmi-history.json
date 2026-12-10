@@ -10414,5 +10414,29 @@
       "trin": 0.36663986734136006,
       "extrema": 0.114
     }
+  },
+  {
+    "date": "2026-12-10",
+    "mmi": 70.61863755549717,
+    "zone": "extreme_greed",
+    "signal": "REDUCE",
+    "color": "#f97316",
+    "emoji": "🟠",
+    "momentum": "rising",
+    "mmiDelta": 1.01,
+    "mmiDeltaWeek": 4.87,
+    "action": "Extreme Greed (>70): avoid opening fresh positions. Markets are overbought and likely to turn downwards. Book partial profits, especially in high-beta and speculative positions.",
+    "analysis": "MMI is at 70.62 in Extreme Greed territory (+1.01 pts today, +4.87 pts this week). Markets are overbought and unlikely to reward fresh long positions. Trail stop-losses on existing holdings, reduce speculative bets, and have a profit-booking plan ready.",
+    "isHighAlert": false,
+    "nifty50Close": 25719.45,
+    "niftyNext50Close": 73414.5,
+    "subIndicators": {
+      "vix": -14.52,
+      "fii": -87516,
+      "skew": -0.21,
+      "momentum": 3.643655562582381,
+      "trin": 0.10633034303755694,
+      "extrema": 0.062
+    }
   }
 ]
