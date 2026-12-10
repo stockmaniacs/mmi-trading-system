@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-10",
+    "mmi": 70.61863755549717,
+    "zone": "extreme_greed",
+    "signal": "REDUCE",
+    "color": "#f97316",
+    "emoji": "🟠",
+    "momentum": "rising",
+    "mmiDelta": 1.01,
+    "mmiDeltaWeek": 4.87,
+    "action": "Extreme Greed (>70): avoid opening fresh positions. Markets are overbought and likely to turn downwards. Book partial profits, especially in high-beta and speculative positions.",
+    "analysis": "MMI is at 70.62 in Extreme Greed territory (+1.01 pts today, +4.87 pts this week). Markets are overbought and unlikely to reward fresh long positions. Trail stop-losses on existing holdings, reduce speculative bets, and have a profit-booking plan ready.",
+    "isHighAlert": false,
+    "nifty50Close": 25719.45,
+    "niftyNext50Close": 73414.5,
+    "subIndicators": {
+      "vix": -14.52,
+      "fii": -87516,
+      "skew": -0.21,
+      "momentum": 3.643655562582381,
+      "trin": 0.10633034303755694,
+      "extrema": 0.062
+    }
+  },
+  {
     "date": "2026-12-09",
     "mmi": 69.61107544635296,
     "zone": "greed",
@@ -2126,30 +2150,6 @@
     "isHighAlert": false,
     "nifty50Close": 24383.6,
     "niftyNext50Close": 73651.3,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
-    }
-  },
-  {
-    "date": "2026-07-30",
-    "mmi": 69.99,
-    "zone": "greed",
-    "signal": "HOLD",
-    "color": "#f59e0b",
-    "emoji": "🟡",
-    "momentum": "rising_fast",
-    "mmiDelta": 14.1,
-    "mmiDeltaWeek": 13.48,
-    "action": "Greed zone (50Ã¢ÂÂ70): stay cautious about new positions. If MMI is heading toward Extreme Greed Ã¢ÂÂ reduce exposure. If cooling from Extreme Greed Ã¢ÂÂ wait for a better entry before deploying fresh capital.",
-    "analysis": "MMI at 70.0 Ã¢ÂÂ High Extreme Greed with upward momentum (+14.1 pts today, +13.5 pts this week). Markets significantly overbought. Avoid all new positions and consider booking profits in weaker holdings.",
-    "isHighAlert": false,
-    "nifty50Close": 24317.15,
-    "niftyNext50Close": 72698.95,
     "subIndicators": {
       "vix": null,
       "fii": null,
