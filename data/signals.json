@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-14",
+    "mmi": 53.40897401278393,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "falling_fast",
+    "mmiDelta": -7.78,
+    "mmiDeltaWeek": -24.23,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has dipped to 53.41 within the Greed zone (-7.78 pts today, -24.23 pts this week). Greed is reducing. More patience is suggested before looking for fresh opportunities — wait for MMI to drop toward Fear or Extreme Fear for a better entry point.",
+    "isHighAlert": false,
+    "nifty50Close": 25931.5,
+    "niftyNext50Close": 73366.35,
+    "subIndicators": {
+      "vix": -14.97,
+      "fii": -88818,
+      "skew": -0.56,
+      "momentum": 3.63914147951976,
+      "trin": -1.1704451261891655,
+      "extrema": 0.058
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "mmi": 61.19028344907099,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "falling_fast",
+    "mmiDelta": -9.43,
+    "mmiDeltaWeek": 0,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has dipped to 61.19 within the Greed zone (-9.43 pts today, +0.00 pts this week). Greed is reducing. More patience is suggested before looking for fresh opportunities — wait for MMI to drop toward Fear or Extreme Fear for a better entry point.",
+    "isHighAlert": false,
+    "nifty50Close": null,
+    "niftyNext50Close": null,
+    "subIndicators": {
+      "vix": null,
+      "fii": null,
+      "skew": null,
+      "momentum": null,
+      "trin": null,
+      "extrema": null
+    }
+  },
+  {
     "date": "2026-12-10",
     "mmi": 70.61863755549717,
     "zone": "extreme_greed",
@@ -2102,54 +2150,6 @@
     "isHighAlert": false,
     "nifty50Close": 24614.9,
     "niftyNext50Close": 74210.55,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
-    }
-  },
-  {
-    "date": "2026-08-03",
-    "mmi": 73.22,
-    "zone": "extreme_greed",
-    "signal": "REDUCE",
-    "color": "#f97316",
-    "emoji": "🟠",
-    "momentum": "neutral",
-    "mmiDelta": 0.21,
-    "mmiDeltaWeek": 24.12,
-    "action": "Extreme Greed (>70): avoid opening fresh positions. Markets are overbought and likely to turn downwards. Book partial profits, especially in high-beta and speculative positions.",
-    "analysis": "MMI at 73.2 Ã¢ÂÂ Extreme Greed (+0.2 pts today, +24.1 pts this week). Risk-reward skewed to the downside. Book partial profits in overvalued names; avoid aggressive new entries.",
-    "isHighAlert": false,
-    "nifty50Close": 24774.3,
-    "niftyNext50Close": 74608.7,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
-    }
-  },
-  {
-    "date": "2026-07-31",
-    "mmi": 73.01,
-    "zone": "extreme_greed",
-    "signal": "REDUCE",
-    "color": "#f97316",
-    "emoji": "🟠",
-    "momentum": "rising_fast",
-    "mmiDelta": 3.02,
-    "mmiDeltaWeek": 23.59,
-    "action": "Extreme Greed (>70): avoid opening fresh positions. Markets are overbought and likely to turn downwards. Book partial profits, especially in high-beta and speculative positions.",
-    "analysis": "MMI at 73.0 Ã¢ÂÂ Extreme Greed (+3.0 pts today, +23.6 pts this week). Risk-reward skewed to the downside. Book partial profits in overvalued names; avoid aggressive new entries.",
-    "isHighAlert": false,
-    "nifty50Close": 24383.6,
-    "niftyNext50Close": 73651.3,
     "subIndicators": {
       "vix": null,
       "fii": null,
