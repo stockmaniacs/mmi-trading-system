@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-16",
+    "mmi": 56.87110483981324,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "rising",
+    "mmiDelta": 1.86,
+    "mmiDeltaWeek": -12.74,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has risen to 56.87, moving toward Extreme Greed territory (+1.86 pts today, -12.74 pts this week). Greed is increasing — be cautious about opening new positions. Stay invested in quality holdings but resist chasing momentum. Monitor for a push above 70.",
+    "isHighAlert": false,
+    "nifty50Close": 25666.7,
+    "niftyNext50Close": 72738.85,
+    "subIndicators": {
+      "vix": -14.58,
+      "fii": -86149,
+      "skew": -0.38,
+      "momentum": 3.533872059893724,
+      "trin": -0.20922766102285634,
+      "extrema": 0.01
+    }
+  },
+  {
     "date": "2026-12-15",
     "mmi": 55.01013977810308,
     "zone": "greed",
@@ -2126,30 +2150,6 @@
     "isHighAlert": false,
     "nifty50Close": 24636,
     "niftyNext50Close": 74526.75,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
-    }
-  },
-  {
-    "date": "2026-08-05",
-    "mmi": 74.42,
-    "zone": "extreme_greed",
-    "signal": "REDUCE",
-    "color": "#f97316",
-    "emoji": "🟠",
-    "momentum": "neutral",
-    "mmiDelta": 0.61,
-    "mmiDeltaWeek": 18.53,
-    "action": "Extreme Greed (>70): avoid opening fresh positions. Markets are overbought and likely to turn downwards. Book partial profits, especially in high-beta and speculative positions.",
-    "analysis": "MMI at 74.4 Ã¢ÂÂ Extreme Greed (+0.6 pts today, +18.5 pts this week). Risk-reward skewed to the downside. Book partial profits in overvalued names; avoid aggressive new entries.",
-    "isHighAlert": false,
-    "nifty50Close": 24624.65,
-    "niftyNext50Close": 74469.95,
     "subIndicators": {
       "vix": null,
       "fii": null,
