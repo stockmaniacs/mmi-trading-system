@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-21",
+    "mmi": 52.6507259420782,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "falling_fast",
+    "mmiDelta": -3.05,
+    "mmiDeltaWeek": -0.76,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has dipped to 52.65 within the Greed zone (-3.05 pts today, -0.76 pts this week). Greed is reducing. More patience is suggested before looking for fresh opportunities — wait for MMI to drop toward Fear or Extreme Fear for a better entry point.",
+    "isHighAlert": false,
+    "nifty50Close": 25562.55,
+    "niftyNext50Close": 72284.4,
+    "subIndicators": {
+      "vix": -13.62,
+      "fii": -94945,
+      "skew": -0.62,
+      "momentum": 3.2745624139062506,
+      "trin": -0.56696591295114,
+      "extrema": 0.016
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "mmi": 55.69852347483986,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "rising_fast",
+    "mmiDelta": 3.86,
+    "mmiDeltaWeek": 0,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has risen to 55.70, moving toward Extreme Greed territory (+3.86 pts today, +0.00 pts this week). Greed is increasing — be cautious about opening new positions. Stay invested in quality holdings but resist chasing momentum. Monitor for a push above 70.",
+    "isHighAlert": false,
+    "nifty50Close": null,
+    "niftyNext50Close": null,
+    "subIndicators": {
+      "vix": null,
+      "fii": null,
+      "skew": null,
+      "momentum": null,
+      "trin": null,
+      "extrema": null
+    }
+  },
+  {
     "date": "2026-12-17",
     "mmi": 51.84147248778639,
     "zone": "greed",
@@ -2109,54 +2157,6 @@
       "momentum": 0.7841687536536767,
       "trin": 1.0735288976637551,
       "extrema": 0.102
-    }
-  },
-  {
-    "date": "2026-08-10",
-    "mmi": 81.38843328581595,
-    "zone": "high_extreme_greed",
-    "signal": "AVOID",
-    "color": "#dc2626",
-    "emoji": "🔴",
-    "momentum": "neutral",
-    "mmiDelta": -0.55,
-    "mmiDeltaWeek": 8.17,
-    "action": "High Extreme Greed (>80): avoid all new positions. Sit on cash. Market is significantly overbought at a rare extreme â a meaningful correction is likely.",
-    "analysis": "MMI stands at 81.4 in High Extreme Greed, though momentum is cooling (-0.6 pts today). A potential topping pattern may be forming. Avoid adding new positions. Trail existing stop-losses upward and watch for follow-through selling over the next few sessions.",
-    "isHighAlert": true,
-    "nifty50Close": 24583.8,
-    "niftyNext50Close": 74766.85,
-    "subIndicators": {
-      "vix": -12.25,
-      "fii": -150058,
-      "skew": -0.28,
-      "momentum": 0.7711771546563958,
-      "trin": 0.41863839889739607,
-      "extrema": 0.114
-    }
-  },
-  {
-    "date": "2026-08-07",
-    "mmi": 81.93,
-    "zone": "high_extreme_greed",
-    "signal": "AVOID",
-    "color": "#dc2626",
-    "emoji": "🔴",
-    "momentum": "rising_fast",
-    "mmiDelta": 3.96,
-    "mmiDeltaWeek": 8.92,
-    "action": "High Extreme Greed (>80): avoid all new positions. Sit on cash. Market is significantly overbought at a rare extreme Ã¢ÂÂ a meaningful correction is likely.",
-    "analysis": "MMI at 81.9 Ã¢ÂÂ High Extreme Greed with upward momentum (+4.0 pts today, +8.9 pts this week). Markets significantly overbought. Avoid all new positions and consider booking profits in weaker holdings.",
-    "isHighAlert": true,
-    "nifty50Close": 24570.65,
-    "niftyNext50Close": 74697.55,
-    "subIndicators": {
-      "vix": null,
-      "fii": null,
-      "skew": null,
-      "momentum": null,
-      "trin": null,
-      "extrema": null
     }
   }
 ]
