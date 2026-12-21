@@ -10558,5 +10558,53 @@
       "trin": -0.4373621553414009,
       "extrema": 0.034
     }
+  },
+  {
+    "date": "2026-12-18",
+    "mmi": 55.69852347483986,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "rising_fast",
+    "mmiDelta": 3.86,
+    "mmiDeltaWeek": 0,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has risen to 55.70, moving toward Extreme Greed territory (+3.86 pts today, +0.00 pts this week). Greed is increasing — be cautious about opening new positions. Stay invested in quality holdings but resist chasing momentum. Monitor for a push above 70.",
+    "isHighAlert": false,
+    "nifty50Close": null,
+    "niftyNext50Close": null,
+    "subIndicators": {
+      "vix": null,
+      "fii": null,
+      "skew": null,
+      "momentum": null,
+      "trin": null,
+      "extrema": null
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "mmi": 52.6507259420782,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "falling_fast",
+    "mmiDelta": -3.05,
+    "mmiDeltaWeek": -0.76,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has dipped to 52.65 within the Greed zone (-3.05 pts today, -0.76 pts this week). Greed is reducing. More patience is suggested before looking for fresh opportunities — wait for MMI to drop toward Fear or Extreme Fear for a better entry point.",
+    "isHighAlert": false,
+    "nifty50Close": 25562.55,
+    "niftyNext50Close": 72284.4,
+    "subIndicators": {
+      "vix": -13.62,
+      "fii": -94945,
+      "skew": -0.62,
+      "momentum": 3.2745624139062506,
+      "trin": -0.56696591295114,
+      "extrema": 0.016
+    }
   }
 ]
