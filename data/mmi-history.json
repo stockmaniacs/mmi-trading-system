@@ -10606,5 +10606,29 @@
       "trin": -0.56696591295114,
       "extrema": 0.016
     }
+  },
+  {
+    "date": "2026-12-22",
+    "mmi": 47.27857580606174,
+    "zone": "fear",
+    "signal": "WATCH",
+    "color": "#84cc16",
+    "emoji": "🟡",
+    "momentum": "falling_fast",
+    "mmiDelta": -5.31,
+    "mmiDeltaWeek": -7.73,
+    "action": "Fear zone (30–50): action depends on trajectory. If MMI is falling → wait for Extreme Fear (<30) as a better entry. If MMI is recovering from Extreme Fear → selective positions may be considered.",
+    "analysis": "MMI has fallen to 47.28 in the Fear zone (-5.31 pts today). Fear is increasing — action depends on trajectory. With MMI dropping, it may be prudent to wait for Extreme Fear (below 30), which is historically a stronger entry point. Prepare your watchlist and stagger planned buys.",
+    "isHighAlert": false,
+    "nifty50Close": 25465.2,
+    "niftyNext50Close": 71826.1,
+    "subIndicators": {
+      "vix": -13.38,
+      "fii": -100089,
+      "skew": -0.62,
+      "momentum": 3.1491631626630303,
+      "trin": 0.25437914463331035,
+      "extrema": -0.026
+    }
   }
 ]
