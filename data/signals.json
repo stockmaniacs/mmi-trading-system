@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-24",
+    "mmi": 56.23867952182294,
+    "zone": "greed",
+    "signal": "HOLD",
+    "color": "#f59e0b",
+    "emoji": "🟡",
+    "momentum": "rising",
+    "mmiDelta": 2.41,
+    "mmiDeltaWeek": 4.4,
+    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
+    "analysis": "MMI has risen to 56.24, moving toward Extreme Greed territory (+2.41 pts today, +4.40 pts this week). Greed is increasing — be cautious about opening new positions. Stay invested in quality holdings but resist chasing momentum. Monitor for a push above 70.",
+    "isHighAlert": false,
+    "nifty50Close": 25280.4,
+    "niftyNext50Close": 71616.1,
+    "subIndicators": {
+      "vix": -12.66,
+      "fii": -106586,
+      "skew": -0.74,
+      "momentum": 2.886597997776496,
+      "trin": 1.5824919897539398,
+      "extrema": -0.014
+    }
+  },
+  {
     "date": "2026-12-23",
     "mmi": 53.896837864562144,
     "zone": "greed",
@@ -2133,30 +2157,6 @@
       "momentum": 0.75614557093587,
       "trin": 0.8420550338561993,
       "extrema": 0.066
-    }
-  },
-  {
-    "date": "2026-08-13",
-    "mmi": 65.64109734067448,
-    "zone": "greed",
-    "signal": "HOLD",
-    "color": "#f59e0b",
-    "emoji": "🟡",
-    "momentum": "falling_fast",
-    "mmiDelta": -7.15,
-    "mmiDeltaWeek": -12.33,
-    "action": "Greed zone (50–70): stay cautious about new positions. If MMI is heading toward Extreme Greed → reduce exposure. If cooling from Extreme Greed → wait for a better entry before deploying fresh capital.",
-    "analysis": "MMI has dipped to 65.6 within the Greed zone (-7.2 pts today, -12.3 pts this week). Greed is reducing. More patience is suggested before looking for fresh opportunities — wait for MMI to drop toward Fear or Extreme Fear for a better entry point.",
-    "isHighAlert": false,
-    "nifty50Close": 24395.85,
-    "niftyNext50Close": 74726.65,
-    "subIndicators": {
-      "vix": -11.42,
-      "fii": -165169,
-      "skew": -0.72,
-      "momentum": 0.7745857800421012,
-      "trin": 0.6758708413632469,
-      "extrema": 0.078
     }
   }
 ]
